@@ -1,0 +1,64 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+access_token
+.kaggle/
+
+# Python virtual environments and caches
+.venv/
+venv/
+*/.venv/
+*/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Datasets and local uploads (R5)
+data/
+!data/.gitkeep
+
+# Model weights (R5 - commit model cards and metrics JSON, never weights)
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.safetensors
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Logs and local SQLite databases
+logs/
+!logs/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Training / Ultralytics temporary runs
+runs/
+wandb/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
