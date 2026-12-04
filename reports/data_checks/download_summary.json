@@ -1,0 +1,51 @@
+{
+  "visdrone": {
+    "present": true,
+    "image_count": 8629,
+    "total_size_mb": 1850.27,
+    "corrupt_count": 0,
+    "corrupt_samples": [],
+    "annotation_files": 8629,
+    "class_histogram": {
+      "car": 187005,
+      "pedestrian": 109187,
+      "motor": 40378,
+      "people": 38560,
+      "van": 32702,
+      "truck": 16284,
+      "bicycle": 13069,
+      "ignored": 12371,
+      "bus": 9117,
+      "tricycle": 6387,
+      "awning-tricycle": 4377,
+      "others": 1829
+    }
+  },
+  "xbd": {
+    "present": true,
+    "image_count": 7464,
+    "total_size_mb": 10496.75,
+    "corrupt_count": 0,
+    "corrupt_samples": [],
+    "json_label_files": 5598,
+    "damage_subtype_histogram": {
+      "no-damage": 117426,
+      "minor-damage": 14980,
+      "major-damage": 14161,
+      "destroyed": 13227,
+      "un-classified": 2993
+    }
+  },
+  "sard": {
+    "present": true,
+    "image_count": 5755,
+    "total_size_mb": 623.09,
+    "corrupt_count": 0,
+    "corrupt_samples": [],
+    "label_txt_files": 5757,
+    "raw_class_id_histogram": {
+      "0": 7424
+    }
+  },
+  "manifest_exists": true
+}
