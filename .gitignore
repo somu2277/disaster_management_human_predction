@@ -29,9 +29,9 @@ frontend/node_modules/
 frontend/dist/
 frontend/.vite/
 
-# Datasets and local uploads (R5)
-data/
-!data/.gitkeep
+# Datasets and local uploads (R5) - anchored to root so ml/data/ is tracked
+/data/*
+!/data/.gitkeep
 
 # Model weights (R5 - commit model cards and metrics JSON, never weights)
 models/**/*.pt
@@ -46,9 +46,9 @@ models/**/*.safetensors
 *.tar.gz
 *.7z
 
-# Logs and local SQLite databases
-logs/
-!logs/.gitkeep
+# Logs and local SQLite databases - anchored to root
+/logs/*
+!/logs/.gitkeep
 *.db
 *.sqlite
 *.sqlite3
