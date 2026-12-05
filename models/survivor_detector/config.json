@@ -1,0 +1,19 @@
+{
+  "class_names": [
+    "person"
+  ],
+  "confidence_threshold": 0.02,
+  "threshold_selection": {
+    "confidence_threshold": 0.02,
+    "val_precision_at_threshold": 0.5021,
+    "val_recall_at_threshold": 0.9275,
+    "rule": "maximize recall subject to precision >= 0.5",
+    "used_fallback": false
+  },
+  "tiled_inference": {
+    "tile_size": 640,
+    "overlap": 0.2,
+    "iou_threshold": 0.45
+  },
+  "smoke_test": false
+}

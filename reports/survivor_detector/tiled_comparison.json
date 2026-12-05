@@ -1,0 +1,8 @@
+{
+  "images_evaluated": 8,
+  "confidence_threshold": 0.02,
+  "standard_total_detections": 186,
+  "tiled_total_detections": 636,
+  "standard_avg_ms": 30.33,
+  "tiled_avg_ms": 111.31
+}

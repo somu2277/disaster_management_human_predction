@@ -1,0 +1,36 @@
+seed: 42
+metadata_csv: data/processed/xbd_crops/metadata.csv
+class_names:
+- no_damage
+- minor_damage
+- major_damage
+- destroyed
+image_size: 224
+batch_size: 64
+num_workers: 4
+label_smoothing: 0.05
+weight_decay: 0.01
+grad_clip_norm: 1.0
+patience: 5
+phase1:
+  epochs: 8
+  lr: 0.0003
+  unfreeze:
+  - layer4
+  - fc
+phase2:
+  epochs: 12
+  lr: 0.0001
+  unfreeze:
+  - layer3
+  - layer4
+  - fc
+output_dir: models/damage_classifier
+report_dir: reports/damage_classifier
+smoke_test:
+  enabled_on_cpu: true
+  max_samples: 50
+  phase1_epochs: 1
+  phase2_epochs: 0
+  batch_size: 8
+  num_workers: 0

@@ -1,0 +1,82 @@
+services:
+  damage-service:
+    build:
+      context: .
+      dockerfile: services/damage_service/Dockerfile
+    ports:
+      - "8001:8001"
+    environment:
+      - MOCK_MODE=${MOCK_MODE:-false}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - BUILDING_DETECTOR_WEIGHTS=/app/models/building_detector/best.pt
+      - DAMAGE_CLASSIFIER_WEIGHTS=/app/models/damage_classifier/best.pt
+      - DAMAGE_CLASS_NAMES_PATH=/app/models/damage_classifier/class_names.json
+      - BUILDING_CONF_THRESHOLD=${BUILDING_CONF_THRESHOLD:-0.25}
+      - BUILDING_CROP_PADDING=${BUILDING_CROP_PADDING:-0.15}
+    volumes:
+      - ./models:/app/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8001/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  survivor-service:
+    build:
+      context: .
+      dockerfile: services/survivor_service/Dockerfile
+    ports:
+      - "8002:8002"
+    environment:
+      - MOCK_MODE=${MOCK_MODE:-false}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - SURVIVOR_DETECTOR_WEIGHTS=/app/models/survivor_detector/best.pt
+      - SURVIVOR_DETECTOR_CONFIG=/app/models/survivor_detector/config.json
+      - TILED_INFERENCE=${TILED_INFERENCE:-false}
+    volumes:
+      - ./models:/app/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8002/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  gateway:
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - MOCK_MODE=${MOCK_MODE:-false}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - DAMAGE_SERVICE_URL=http://damage-service:8001
+      - SURVIVOR_SERVICE_URL=http://survivor-service:8002
+      - DATABASE_URL=sqlite:////app/data/gateway.db
+      - UPLOAD_DIR=/app/data/uploads
+      - CORS_ORIGINS=http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models:ro
+    depends_on:
+      damage-service:
+        condition: service_healthy
+      survivor-service:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "8080:80"
+    depends_on:
+      gateway:
+        condition: service_healthy

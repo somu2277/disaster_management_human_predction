@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "e4f879f8-6c50-4413-b99c-d0111405218c",
+    "filename": "xbd_test_disaster.png",
+    "created_at": "2026-12-05T05:18:53.819799Z",
+    "gps": {
+      "source": "none"
+    },
+    "damage": {
+      "status": "ok",
+      "building_count": 9,
+      "counts": {
+        "no_damage": 5,
+        "minor_damage": 1,
+        "major_damage": 0,
+        "destroyed": 3
+      },
+      "worst_class": "destroyed",
+      "buildings": [
+        {
+          "bbox": [
+            321.27,
+            876.18,
+            339.19,
+            907.93
+          ],
+          "detector_confidence": 0.3716,
+          "damage_class": "destroyed",
+          "class_probs": {
+            "no_damage": 0.0499,
+            "minor_damage": 0.2406,
+            "major_damage": 0.276,
+            "destroyed": 0.4335
+          }
+        },
+        {
+          "bbox": [
+            399.95,
+            1010.82,
+            414.7,
+            1023.05
+          ],
+          "detector_confidence": 0.3383,
+          "damage_class": "destroyed",
+          "class_probs": {
+            "no_damage": 0.3419,
+            "minor_damage": 0.084,
+            "major_damage": 0.1352,
+            "destroyed": 0.4389
+          }
+        },
+        {
+          "bbox": [
+            400.64,
+            989.02,
+            421.69,
+            1001.46
+          ],
+          "detector_confidence": 0.3338,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.6664,
+            "minor_damage": 0.0498,
+            "major_damage": 0.0491,
+            "destroyed": 0.2348
+          }
+        },
+        {
+          "bbox": [
+            163.07,
+            1007.73,
+            179.04,
+            1023.23
+          ],
+          "detector_confidence": 0.3283,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.7297,
+            "minor_damage": 0.1771,
+            "major_damage": 0.0493,
+            "destroyed": 0.0439
+          }
+        },
+        {
+          "bbox": [
+            240.16,
+            1008.25,
+            269.86,
+            1023.87
+          ],
+          "detector_confidence": 0.2927,
+          "damage_class": "destroyed",
+          "class_probs": {
+            "no_damage": 0.0153,
+            "minor_damage": 0.1645,
+            "major_damage": 0.2908,
+            "destroyed": 0.5294
+          }
+        },
+        {
+          "bbox": [
+            468.03,
+            1007.37,
+            485.33,
+            1022.01
+          ],
+          "detector_confidence": 0.2732,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.5187,
+            "minor_damage": 0.1603,
+            "major_damage": 0.1304,
+            "destroyed": 0.1906
+          }
+        },
+        {
+          "bbox": [
+            197.04,
+            853.9,
+            212.23,
+            869.59
+          ],
+          "detector_confidence": 0.2656,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.5356,
+            "minor_damage": 0.2234,
+            "major_damage": 0.2217,
+            "destroyed": 0.0193
+          }
+        },
+        {
+          "bbox": [
+            253.95,
+            937.34,
+            267.35,
+            953.52
+          ],
+          "detector_confidence": 0.2645,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.4652,
+            "minor_damage": 0.3313,
+            "major_damage": 0.1403,
+            "destroyed": 0.0631
+          }
+        },
+        {
+          "bbox": [
+            486.31,
+            1008.22,
+            506.34,
+            1022.82
+          ],
+          "detector_confidence": 0.2606,
+          "damage_class": "minor_damage",
+          "class_probs": {
+            "no_damage": 0.2534,
+            "minor_damage": 0.4178,
+            "major_damage": 0.2644,
+            "destroyed": 0.0644
+          }
+        }
+      ]
+    },
+    "survivors": {
+      "status": "ok",
+      "count": 3,
+      "detections": [
+        {
+          "bbox": [
+            458.08,
+            1002.08,
+            513.33,
+            1024.0
+          ],
+          "confidence": 0.02317812666296959
+        },
+        {
+          "bbox": [
+            475.88,
+            995.46,
+            540.47,
+            1023.93
+          ],
+          "confidence": 0.021947793662548065
+        },
+        {
+          "bbox": [
+            512.61,
+            988.8,
+            539.91,
+            1024.0
+          ],
+          "confidence": 0.02166290581226349
+        }
+      ]
+    },
+    "priority": {
+      "score": 10,
+      "level": "CRITICAL",
+      "explanation": "Destroyed buildings present (7) + 3 survivors detected (+3)"
+    },
+    "timings_ms": {
+      "damage": 892,
+      "survivors": 320,
+      "total": 972
+    },
+    "model_versions": {
+      "building_detector": "yolov8s-a0b666ba76ea",
+      "damage_classifier": "resnet50-1c6b2ba9a8ef",
+      "survivor_detector": "yolov8s-survivor-333e34021194"
+    },
+    "mock_mode": false
+  },
+  {
+    "id": "1dda9748-68c4-4db6-803d-1cd780d9367b",
+    "filename": "visdrone_aerial_people.jpg",
+    "created_at": "2026-12-05T05:18:54.303181Z",
+    "gps": {
+      "source": "none"
+    },
+    "damage": {
+      "status": "ok",
+      "building_count": 3,
+      "counts": {
+        "no_damage": 2,
+        "minor_damage": 0,
+        "major_damage": 1,
+        "destroyed": 0
+      },
+      "worst_class": "major_damage",
+      "buildings": [
+        {
+          "bbox": [
+            607.93,
+            0.0,
+            685.83,
+            107.84
+          ],
+          "detector_confidence": 0.4408,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.6597,
+            "minor_damage": 0.0772,
+            "major_damage": 0.2386,
+            "destroyed": 0.0245
+          }
+        },
+        {
+          "bbox": [
+            1374.89,
+            0.62,
+            1563.99,
+            56.79
+          ],
+          "detector_confidence": 0.376,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.4872,
+            "minor_damage": 0.2773,
+            "major_damage": 0.1887,
+            "destroyed": 0.0468
+          }
+        },
+        {
+          "bbox": [
+            58.19,
+            44.68,
+            181.71,
+            91.93
+          ],
+          "detector_confidence": 0.2573,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.1877,
+            "minor_damage": 0.1216,
+            "major_damage": 0.6722,
+            "destroyed": 0.0185
+          }
+        }
+      ]
+    },
+    "survivors": {
+      "status": "ok",
+      "count": 13,
+      "detections": [
+        {
+          "bbox": [
+            914.62,
+            553.54,
+            953.47,
+            706.84
+          ],
+          "confidence": 0.47593605518341064
+        },
+        {
+          "bbox": [
+            498.77,
+            938.82,
+            562.42,
+            1058.17
+          ],
+          "confidence": 0.23595298826694489
+        },
+        {
+          "bbox": [
+            1157.53,
+            1.71,
+            1238.98,
+            60.76
+          ],
+          "confidence": 0.23272889852523804
+        },
+        {
+          "bbox": [
+            949.42,
+            546.78,
+            997.54,
+            696.92
+          ],
+          "confidence": 0.15311145782470703
+        },
+        {
+          "bbox": [
+            882.4,
+            560.97,
+            918.69,
+            702.25
+          ],
+          "confidence": 0.12526175379753113
+        },
+        {
+          "bbox": [
+            855.57,
+            586.54,
+            885.23,
+            705.4
+          ],
+          "confidence": 0.09986305236816406
+        },
+        {
+          "bbox": [
+            805.01,
+            1007.69,
+            837.29,
+            1077.21
+          ],
+          "confidence": 0.07986964285373688
+        },
+        {
+          "bbox": [
+            991.5,
+            559.93,
+            1046.08,
+            697.14
+          ],
+          "confidence": 0.07914412766695023
+        },
+        {
+          "bbox": [
+            837.25,
+            590.58,
+            870.9,
+            709.7
+          ],
+          "confidence": 0.051134996116161346
+        },
+        {
+          "bbox": [
+            971.55,
+            568.65,
+            1021.23,
+            713.35
+          ],
+          "confidence": 0.04716349393129349
+        },
+        {
+          "bbox": [
+            952.9,
+            369.16,
+            996.92,
+            469.46
+          ],
+          "confidence": 0.025189049541950226
+        },
+        {
+          "bbox": [
+            864.05,
+            552.16,
+            909.89,
+            702.9
+          ],
+          "confidence": 0.022567493841052055
+        },
+        {
+          "bbox": [
+            1016.79,
+            527.11,
+            1092.86,
+            696.33
+          ],
+          "confidence": 0.02196609228849411
+        }
+      ]
+    },
+    "priority": {
+      "score": 8,
+      "level": "HIGH",
+      "explanation": "Major damage buildings present (5) + 13 survivors detected (+3, capped at +3)"
+    },
+    "timings_ms": {
+      "damage": 422,
+      "survivors": 224,
+      "total": 478
+    },
+    "model_versions": {
+      "building_detector": "yolov8s-a0b666ba76ea",
+      "damage_classifier": "resnet50-1c6b2ba9a8ef",
+      "survivor_detector": "yolov8s-survivor-333e34021194"
+    },
+    "mock_mode": false
+  },
+  {
+    "id": "fac27ed0-debb-421f-932a-5dbef2e7a626",
+    "filename": "sard_rescue_multi.jpg",
+    "created_at": "2026-12-05T05:18:54.608222Z",
+    "gps": {
+      "source": "none"
+    },
+    "damage": {
+      "status": "ok",
+      "building_count": 0,
+      "counts": {
+        "no_damage": 0,
+        "minor_damage": 0,
+        "major_damage": 0,
+        "destroyed": 0
+      },
+      "buildings": []
+    },
+    "survivors": {
+      "status": "ok",
+      "count": 3,
+      "detections": [
+        {
+          "bbox": [
+            129.0,
+            241.38,
+            171.81,
+            343.25
+          ],
+          "confidence": 0.7535092830657959
+        },
+        {
+          "bbox": [
+            168.63,
+            274.43,
+            207.5,
+            400.06
+          ],
+          "confidence": 0.7490249276161194
+        },
+        {
+          "bbox": [
+            31.57,
+            257.48,
+            55.32,
+            338.16
+          ],
+          "confidence": 0.5355135798454285
+        }
+      ]
+    },
+    "priority": {
+      "score": 3,
+      "level": "MEDIUM",
+      "explanation": "No buildings detected (0) + 3 survivors detected (+3)"
+    },
+    "timings_ms": {
+      "damage": 243,
+      "survivors": 244,
+      "total": 257
+    },
+    "model_versions": {
+      "building_detector": "yolov8s-a0b666ba76ea",
+      "damage_classifier": "resnet50-1c6b2ba9a8ef",
+      "survivor_detector": "yolov8s-survivor-333e34021194"
+    },
+    "mock_mode": false
+  },
+  {
+    "id": "d8ca80e3-554a-4562-b67e-f48c262ed4ac",
+    "filename": "street_brick_highrise.jpg",
+    "created_at": "2026-12-05T05:18:55.068094Z",
+    "gps": {
+      "source": "none"
+    },
+    "damage": {
+      "status": "ok",
+      "building_count": 4,
+      "counts": {
+        "no_damage": 4,
+        "minor_damage": 0,
+        "major_damage": 0,
+        "destroyed": 0
+      },
+      "worst_class": "no_damage",
+      "buildings": [
+        {
+          "bbox": [
+            0.0,
+            305.05,
+            21.08,
+            368.65
+          ],
+          "detector_confidence": 0.3227,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.7064,
+            "minor_damage": 0.062,
+            "major_damage": 0.1454,
+            "destroyed": 0.0862
+          }
+        },
+        {
+          "bbox": [
+            257.84,
+            272.05,
+            383.06,
+            391.93
+          ],
+          "detector_confidence": 0.2977,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.7188,
+            "minor_damage": 0.0289,
+            "major_damage": 0.2074,
+            "destroyed": 0.0449
+          }
+        },
+        {
+          "bbox": [
+            128.34,
+            391.99,
+            148.81,
+            451.91
+          ],
+          "detector_confidence": 0.2596,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.7941,
+            "minor_damage": 0.1344,
+            "major_damage": 0.0306,
+            "destroyed": 0.0409
+          }
+        },
+        {
+          "bbox": [
+            180.93,
+            305.01,
+            194.04,
+            377.88
+          ],
+          "detector_confidence": 0.2573,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.6728,
+            "minor_damage": 0.1685,
+            "major_damage": 0.1142,
+            "destroyed": 0.0445
+          }
+        }
+      ]
+    },
+    "survivors": {
+      "status": "ok",
+      "count": 15,
+      "detections": [
+        {
+          "bbox": [
+            115.68,
+            311.79,
+            148.62,
+            380.21
+          ],
+          "confidence": 0.36888736486434937
+        },
+        {
+          "bbox": [
+            147.93,
+            308.17,
+            183.04,
+            377.51
+          ],
+          "confidence": 0.2717745900154114
+        },
+        {
+          "bbox": [
+            305.99,
+            94.65,
+            387.0,
+            367.27
+          ],
+          "confidence": 0.17196795344352722
+        },
+        {
+          "bbox": [
+            156.67,
+            136.49,
+            184.31,
+            262.14
+          ],
+          "confidence": 0.06761358678340912
+        },
+        {
+          "bbox": [
+            73.42,
+            355.31,
+            96.68,
+            385.07
+          ],
+          "confidence": 0.06624902039766312
+        },
+        {
+          "bbox": [
+            31.04,
+            347.34,
+            62.67,
+            411.65
+          ],
+          "confidence": 0.049875255674123764
+        },
+        {
+          "bbox": [
+            1.23,
+            422.82,
+            58.88,
+            453.99
+          ],
+          "confidence": 0.04779927060008049
+        },
+        {
+          "bbox": [
+            256.23,
+            400.51,
+            286.93,
+            451.0
+          ],
+          "confidence": 0.0445820651948452
+        },
+        {
+          "bbox": [
+            255.95,
+            39.61,
+            387.0,
+            317.73
+          ],
+          "confidence": 0.03954792767763138
+        },
+        {
+          "bbox": [
+            108.89,
+            387.2,
+            133.38,
+            455.37
+          ],
+          "confidence": 0.03927135095000267
+        },
+        {
+          "bbox": [
+            120.68,
+            311.34,
+            172.39,
+            378.71
+          ],
+          "confidence": 0.037271857261657715
+        },
+        {
+          "bbox": [
+            63.02,
+            391.52,
+            100.05,
+            451.24
+          ],
+          "confidence": 0.032792963087558746
+        },
+        {
+          "bbox": [
+            93.7,
+            317.16,
+            120.12,
+            381.94
+          ],
+          "confidence": 0.028714077547192574
+        },
+        {
+          "bbox": [
+            286.58,
+            323.27,
+            320.53,
+            390.31
+          ],
+          "confidence": 0.02617928758263588
+        },
+        {
+          "bbox": [
+            85.67,
+            2.71,
+            198.2,
+            176.91
+          ],
+          "confidence": 0.024630218744277954
+        }
+      ]
+    },
+    "priority": {
+      "score": 3,
+      "level": "MEDIUM",
+      "explanation": "No damage buildings present (0) + 15 survivors detected (+3, capped at +3)"
+    },
+    "timings_ms": {
+      "damage": 442,
+      "survivors": 199,
+      "total": 450
+    },
+    "model_versions": {
+      "building_detector": "yolov8s-a0b666ba76ea",
+      "damage_classifier": "resnet50-1c6b2ba9a8ef",
+      "survivor_detector": "yolov8s-survivor-333e34021194"
+    },
+    "mock_mode": false
+  },
+  {
+    "id": "d986c2a6-38eb-4af3-8ec9-b7b88837e5d9",
+    "filename": "qissa_qr_code.png",
+    "created_at": "2026-12-05T05:18:56.514721Z",
+    "gps": {
+      "source": "none"
+    },
+    "damage": {
+      "status": "ok",
+      "building_count": 18,
+      "counts": {
+        "no_damage": 2,
+        "minor_damage": 0,
+        "major_damage": 16,
+        "destroyed": 0
+      },
+      "worst_class": "major_damage",
+      "buildings": [
+        {
+          "bbox": [
+            301.4,
+            582.59,
+            363.81,
+            614.42
+          ],
+          "detector_confidence": 0.5682,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0523,
+            "minor_damage": 0.2519,
+            "major_damage": 0.6721,
+            "destroyed": 0.0237
+          }
+        },
+        {
+          "bbox": [
+            457.16,
+            107.22,
+            520.18,
+            139.6
+          ],
+          "detector_confidence": 0.5045,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0765,
+            "minor_damage": 0.2777,
+            "major_damage": 0.62,
+            "destroyed": 0.0258
+          }
+        },
+        {
+          "bbox": [
+            521.62,
+            235.05,
+            553.08,
+            265.33
+          ],
+          "detector_confidence": 0.4263,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0775,
+            "minor_damage": 0.1828,
+            "major_damage": 0.7156,
+            "destroyed": 0.0241
+          }
+        },
+        {
+          "bbox": [
+            555.77,
+            267.43,
+            583.95,
+            329.38
+          ],
+          "detector_confidence": 0.4262,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.092,
+            "minor_damage": 0.1746,
+            "major_damage": 0.7067,
+            "destroyed": 0.0268
+          }
+        },
+        {
+          "bbox": [
+            366.83,
+            519.83,
+            427.52,
+            551.37
+          ],
+          "detector_confidence": 0.3739,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0739,
+            "minor_damage": 0.287,
+            "major_damage": 0.6171,
+            "destroyed": 0.022
+          }
+        },
+        {
+          "bbox": [
+            617.73,
+            267.89,
+            647.09,
+            298.17
+          ],
+          "detector_confidence": 0.3451,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0887,
+            "minor_damage": 0.1495,
+            "major_damage": 0.738,
+            "destroyed": 0.0238
+          }
+        },
+        {
+          "bbox": [
+            775.36,
+            457.07,
+            805.77,
+            488.08
+          ],
+          "detector_confidence": 0.3371,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0422,
+            "minor_damage": 0.256,
+            "major_damage": 0.681,
+            "destroyed": 0.0209
+          }
+        },
+        {
+          "bbox": [
+            742.94,
+            424.94,
+            773.81,
+            455.76
+          ],
+          "detector_confidence": 0.3128,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0915,
+            "minor_damage": 0.1301,
+            "major_damage": 0.7487,
+            "destroyed": 0.0297
+          }
+        },
+        {
+          "bbox": [
+            457.67,
+            488.51,
+            489.26,
+            519.46
+          ],
+          "detector_confidence": 0.3124,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0739,
+            "minor_damage": 0.1789,
+            "major_damage": 0.7198,
+            "destroyed": 0.0274
+          }
+        },
+        {
+          "bbox": [
+            771.44,
+            64.17,
+            988.66,
+            248.75
+          ],
+          "detector_confidence": 0.3073,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.6092,
+            "minor_damage": 0.1637,
+            "major_damage": 0.133,
+            "destroyed": 0.0941
+          }
+        },
+        {
+          "bbox": [
+            237.4,
+            456.34,
+            267.33,
+            487.54
+          ],
+          "detector_confidence": 0.2962,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0681,
+            "minor_damage": 0.1732,
+            "major_damage": 0.7348,
+            "destroyed": 0.0238
+          }
+        },
+        {
+          "bbox": [
+            236.68,
+            330.35,
+            266.73,
+            361.78
+          ],
+          "detector_confidence": 0.291,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0709,
+            "minor_damage": 0.1602,
+            "major_damage": 0.7425,
+            "destroyed": 0.0263
+          }
+        },
+        {
+          "bbox": [
+            523.72,
+            362.13,
+            552.49,
+            392.07
+          ],
+          "detector_confidence": 0.2856,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.1342,
+            "minor_damage": 0.1698,
+            "major_damage": 0.6642,
+            "destroyed": 0.0318
+          }
+        },
+        {
+          "bbox": [
+            268.03,
+            614.85,
+            298.7,
+            645.49
+          ],
+          "detector_confidence": 0.2712,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0776,
+            "minor_damage": 0.1506,
+            "major_damage": 0.7439,
+            "destroyed": 0.0278
+          }
+        },
+        {
+          "bbox": [
+            237.55,
+            582.42,
+            267.77,
+            614.22
+          ],
+          "detector_confidence": 0.2681,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0654,
+            "minor_damage": 0.2461,
+            "major_damage": 0.6675,
+            "destroyed": 0.021
+          }
+        },
+        {
+          "bbox": [
+            110.11,
+            456.93,
+            140.08,
+            487.63
+          ],
+          "detector_confidence": 0.2677,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0538,
+            "minor_damage": 0.2161,
+            "major_damage": 0.7049,
+            "destroyed": 0.0251
+          }
+        },
+        {
+          "bbox": [
+            237.52,
+            393.27,
+            266.69,
+            424.57
+          ],
+          "detector_confidence": 0.2527,
+          "damage_class": "major_damage",
+          "class_probs": {
+            "no_damage": 0.0558,
+            "minor_damage": 0.1666,
+            "major_damage": 0.7583,
+            "destroyed": 0.0192
+          }
+        },
+        {
+          "bbox": [
+            55.53,
+            62.32,
+            310.52,
+            254.74
+          ],
+          "detector_confidence": 0.2518,
+          "damage_class": "no_damage",
+          "class_probs": {
+            "no_damage": 0.5419,
+            "minor_damage": 0.1955,
+            "major_damage": 0.1032,
+            "destroyed": 0.1594
+          }
+        }
+      ]
+    },
+    "survivors": {
+      "status": "ok",
+      "count": 0,
+      "detections": []
+    },
+    "priority": {
+      "score": 5,
+      "level": "MEDIUM",
+      "explanation": "Major damage buildings present (5) + 0 survivors detected (+0)"
+    },
+    "timings_ms": {
+      "damage": 1423,
+      "survivors": 238,
+      "total": 1451
+    },
+    "model_versions": {
+      "building_detector": "yolov8s-a0b666ba76ea",
+      "damage_classifier": "resnet50-1c6b2ba9a8ef",
+      "survivor_detector": "yolov8s-survivor-333e34021194"
+    },
+    "mock_mode": false
+  }
+]

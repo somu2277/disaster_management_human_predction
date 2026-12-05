@@ -1,0 +1,26 @@
+{
+  "dataset": "visdrone_person",
+  "splits": {
+    "train": {
+      "images": 6471,
+      "images_with_person": 5684,
+      "person_boxes": 106393,
+      "dropped_other_boxes": 247154,
+      "dropped_invalid_boxes": 3
+    },
+    "val": {
+      "images": 548,
+      "images_with_person": 531,
+      "person_boxes": 13969,
+      "dropped_other_boxes": 26200,
+      "dropped_invalid_boxes": 0
+    },
+    "test": {
+      "images": 1610,
+      "images_with_person": 1267,
+      "person_boxes": 27382,
+      "dropped_other_boxes": 50165,
+      "dropped_invalid_boxes": 0
+    }
+  }
+}

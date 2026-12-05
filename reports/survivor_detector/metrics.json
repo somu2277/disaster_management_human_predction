@@ -1,0 +1,50 @@
+{
+  "saved_at": "2026-12-05T04:13:05.033603+00:00",
+  "smoke_test": false,
+  "warning": null,
+  "metrics": {
+    "visdrone_val": {
+      "mAP50": 0.032,
+      "mAP50_95": 0.0142,
+      "precision": 0.1475,
+      "recall": 0.0551
+    },
+    "sard_val": {
+      "mAP50": 0.9076,
+      "mAP50_95": 0.5687,
+      "precision": 0.9416,
+      "recall": 0.8319
+    },
+    "threshold_selection": {
+      "confidence_threshold": 0.02,
+      "val_precision_at_threshold": 0.5021,
+      "val_recall_at_threshold": 0.9275,
+      "rule": "maximize recall subject to precision >= 0.5",
+      "used_fallback": false
+    },
+    "tiled_vs_standard_val": {
+      "images_evaluated": 8,
+      "confidence_threshold": 0.02,
+      "standard_total_detections": 186,
+      "tiled_total_detections": 636,
+      "standard_avg_ms": 30.33,
+      "tiled_avg_ms": 111.31
+    },
+    "sample_predictions": [
+      "reports/survivor_detector/samples/pred_0000001_02999_d_0000005.jpg",
+      "reports/survivor_detector/samples/pred_0000001_03499_d_0000006.jpg",
+      "reports/survivor_detector/samples/pred_0000001_03999_d_0000007.jpg",
+      "reports/survivor_detector/samples/pred_0000001_04527_d_0000008.jpg",
+      "reports/survivor_detector/samples/pred_0000001_05249_d_0000009.jpg",
+      "reports/survivor_detector/samples/pred_0000001_05499_d_0000010.jpg",
+      "reports/survivor_detector/samples/pred_gss1007_jpg.rf.efc15b26b138ce05cd67dacceade4d3a.jpg",
+      "reports/survivor_detector/samples/pred_gss1009_jpg.rf.0f51d42e5c53bd18c4b08bf7fbc7846f.jpg",
+      "reports/survivor_detector/samples/pred_gss1009_jpg.rf.1354971ff455973bfb7975ec14493ee6.jpg",
+      "reports/survivor_detector/samples/pred_gss1009_jpg.rf.219801e0bc681b08c69b4e6e6f86195b.jpg"
+    ],
+    "stage1_epochs": 15,
+    "stage2_epochs": 15,
+    "imgsz": 640,
+    "status": "PASSED"
+  }
+}

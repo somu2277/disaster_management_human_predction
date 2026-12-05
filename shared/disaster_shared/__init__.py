@@ -4,6 +4,10 @@ from .contracts import (
     DAMAGE_CLASSES,
     SEVERITY_POINTS,
     AnalyzeResponse,
+    BriefingFallbackReason,
+    BriefingHealthInfo,
+    BriefingResponse,
+    BriefingSource,
     BuildingDetection,
     DamageClass,
     DamageCounts,
@@ -26,11 +30,16 @@ from .contracts import (
     TimingsMs,
     VersionResponse,
 )
+from .media import ImageValidationError, sha256_short, validate_and_open_image
 
 __all__ = [
     "DAMAGE_CLASSES",
     "SEVERITY_POINTS",
     "AnalyzeResponse",
+    "BriefingFallbackReason",
+    "BriefingHealthInfo",
+    "BriefingResponse",
+    "BriefingSource",
     "BuildingDetection",
     "DamageClass",
     "DamageCounts",
@@ -40,6 +49,7 @@ __all__ = [
     "GpsInfo",
     "GpsSource",
     "HealthResponse",
+    "ImageValidationError",
     "ModelVersionInfo",
     "PaginatedResultsResponse",
     "PriorityInfo",
@@ -52,4 +62,6 @@ __all__ = [
     "SurvivorGatewaySection",
     "TimingsMs",
     "VersionResponse",
+    "sha256_short",
+    "validate_and_open_image",
 ]

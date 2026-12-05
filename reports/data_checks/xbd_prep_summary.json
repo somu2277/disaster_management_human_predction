@@ -1,0 +1,63 @@
+{
+  "dataset": "xbd",
+  "total_labeled_post_tiles": 2799,
+  "competition_unlabeled_post_tiles_copied": 933,
+  "events_per_split": {
+    "train": [
+      "guatemala-volcano",
+      "hurricane-harvey",
+      "hurricane-michael",
+      "mexico-earthquake",
+      "palu-tsunami",
+      "socal-fire"
+    ],
+    "val": [
+      "hurricane-florence",
+      "santa-rosa-wildfire"
+    ],
+    "test": [
+      "hurricane-matthew",
+      "midwest-flooding"
+    ]
+  },
+  "images_per_split": {
+    "train": 1737,
+    "val": 545,
+    "test": 517
+  },
+  "yolo_building_boxes_per_split": {
+    "train": 120690,
+    "val": 19396,
+    "test": 22695
+  },
+  "crop_counts_per_split": {
+    "train": {
+      "no_damage": 82525,
+      "minor_damage": 7712,
+      "destroyed": 5684,
+      "major_damage": 10268
+    },
+    "val": {
+      "no_damage": 12749,
+      "minor_damage": 186,
+      "major_damage": 1157,
+      "destroyed": 3295
+    },
+    "test": {
+      "minor_damage": 5779,
+      "no_damage": 9187,
+      "major_damage": 1776,
+      "destroyed": 1646
+    }
+  },
+  "dropped_unclassified": 2993,
+  "dropped_too_small_lt_16px": 17830,
+  "leakage_check": {
+    "image_train_val_overlap": 0,
+    "image_train_test_overlap": 0,
+    "image_val_test_overlap": 0,
+    "event_train_val_overlap": [],
+    "event_train_test_overlap": [],
+    "event_val_test_overlap": []
+  }
+}

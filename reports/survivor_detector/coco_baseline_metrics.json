@@ -1,0 +1,29 @@
+{
+  "saved_at": "2026-12-04T13:00:01.538694+00:00",
+  "model_version": "yolov8s-coco-pretrained-person-1f47a78bf100",
+  "weights_path": ".cache/ultralytics/yolov8s.pt",
+  "weights_sha256_short": "1f47a78bf100",
+  "smoke_test": false,
+  "fine_tuned": false,
+  "provenance": "COCO-pretrained, NOT fine-tuned on aerial data",
+  "baseline_note": "Pretrained COCO yolov8s.pt (class 0: person only) baseline evaluated on VisDrone2019-DET val BEFORE fine-tuning. This is the baseline to beat after training.",
+  "dataset": "data/processed/visdrone_person/data.yaml",
+  "split": "val",
+  "eval_classes": [
+    0
+  ],
+  "imgsz": 640,
+  "metrics": {
+    "person_precision": 0.479391,
+    "person_recall": 0.246403,
+    "person_mAP50": 0.237595,
+    "person_mAP50_95": 0.092438,
+    "gt_person_instances": null,
+    "speed_ms": {
+      "preprocess": 1.57,
+      "inference": 139.94,
+      "loss": 0.0,
+      "postprocess": 3.32
+    }
+  }
+}

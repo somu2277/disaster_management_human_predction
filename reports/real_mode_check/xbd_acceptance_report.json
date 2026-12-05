@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-05T05:19:25.153599+00:00",
+  "status": "PASSED",
+  "mode": "gateway:http://127.0.0.1:19100",
+  "images_evaluated": 24,
+  "metrics": {
+    "total_gt_buildings": 5903,
+    "matched_buildings": 1642,
+    "unmatched_gt_buildings": 4261,
+    "building_detection_recall": 0.2782,
+    "macro_f1": 0.333,
+    "tile_worst_class_accuracy": 0.4167,
+    "per_class": {
+      "no_damage": {
+        "precision": 0.7312,
+        "recall": 0.722,
+        "f1": 0.7266,
+        "support": 957
+      },
+      "minor_damage": {
+        "precision": 0.5736,
+        "recall": 0.3292,
+        "f1": 0.4183,
+        "support": 568
+      },
+      "major_damage": {
+        "precision": 0.1205,
+        "recall": 0.2411,
+        "f1": 0.1607,
+        "support": 112
+      },
+      "destroyed": {
+        "precision": 0.0136,
+        "recall": 0.4,
+        "f1": 0.0263,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        691,
+        115,
+        146,
+        5
+      ],
+      [
+        219,
+        187,
+        50,
+        112
+      ],
+      [
+        33,
+        24,
+        27,
+        28
+      ],
+      [
+        2,
+        0,
+        1,
+        2
+      ]
+    ],
+    "class_order": [
+      "no_damage",
+      "minor_damage",
+      "major_damage",
+      "destroyed"
+    ]
+  }
+}

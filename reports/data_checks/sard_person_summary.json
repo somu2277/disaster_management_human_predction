@@ -1,0 +1,29 @@
+{
+  "dataset": "sard_person",
+  "raw_names": [
+    "human"
+  ],
+  "remapped_human_ids": [
+    0
+  ],
+  "splits": {
+    "train": {
+      "images": 4041,
+      "images_with_person": 3470,
+      "person_boxes": 5229,
+      "dropped_non_human_boxes": 0
+    },
+    "val": {
+      "images": 1144,
+      "images_with_person": 967,
+      "person_boxes": 1463,
+      "dropped_non_human_boxes": 0
+    },
+    "test": {
+      "images": 570,
+      "images_with_person": 486,
+      "person_boxes": 732,
+      "dropped_non_human_boxes": 0
+    }
+  }
+}

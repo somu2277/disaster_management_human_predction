@@ -1,0 +1,195 @@
+{
+  "gateway_url": "http://127.0.0.1:19100",
+  "health_snapshot": {
+    "status": "ok",
+    "service": "gateway",
+    "mock_mode": false,
+    "services": {
+      "damage_service": {
+        "status": "ok",
+        "model_loaded": true,
+        "mock_mode": false,
+        "versions": {
+          "building_detector": "yolov8s-a0b666ba76ea",
+          "damage_classifier": "resnet50-1c6b2ba9a8ef"
+        },
+        "error": null
+      },
+      "survivor_service": {
+        "status": "ok",
+        "model_loaded": true,
+        "mock_mode": false,
+        "versions": {
+          "survivor_detector": "yolov8s-survivor-333e34021194"
+        },
+        "error": null
+      }
+    },
+    "briefing": {
+      "enabled": false,
+      "key_present": true,
+      "last_status": "template:disabled"
+    }
+  },
+  "total_images": 12,
+  "median_latency_ms": 1220.86,
+  "p95_latency_ms": 2651.31,
+  "samples": [
+    {
+      "id": "e5c3dc99-07ce-458b-aef5-29930901e58e",
+      "domain": "xbd_test",
+      "filename": "hurricane-matthew_00000000_post_disaster.png",
+      "gps_source": "manual",
+      "building_count": 9,
+      "worst_class": "destroyed",
+      "survivor_count": 3,
+      "priority_score": 10,
+      "priority_level": "CRITICAL",
+      "e2e_latency_ms": 2651.31,
+      "annotated_path": "reports/samples/01_xbd_test_hurricane-matthew_00000000_post_disaster_annotated.jpg"
+    },
+    {
+      "id": "97f2c8a3-c57f-4510-9568-a89facdde57f",
+      "domain": "xbd_test",
+      "filename": "hurricane-matthew_00000001_post_disaster.png",
+      "gps_source": "manual",
+      "building_count": 0,
+      "worst_class": null,
+      "survivor_count": 1,
+      "priority_score": 1,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 973.74,
+      "annotated_path": "reports/samples/02_xbd_test_hurricane-matthew_00000001_post_disaster_annotated.jpg"
+    },
+    {
+      "id": "75033535-0693-4c8d-b44e-0e6f7c810a63",
+      "domain": "xbd_test",
+      "filename": "hurricane-matthew_00000002_post_disaster.png",
+      "gps_source": "manual",
+      "building_count": 1,
+      "worst_class": "no_damage",
+      "survivor_count": 1,
+      "priority_score": 1,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 1118.19,
+      "annotated_path": "reports/samples/03_xbd_test_hurricane-matthew_00000002_post_disaster_annotated.jpg"
+    },
+    {
+      "id": "7b9cc281-c818-4e94-ac14-5ea2551b4af9",
+      "domain": "xbd_test",
+      "filename": "hurricane-matthew_00000003_post_disaster.png",
+      "gps_source": "manual",
+      "building_count": 25,
+      "worst_class": "destroyed",
+      "survivor_count": 1,
+      "priority_score": 8,
+      "priority_level": "HIGH",
+      "e2e_latency_ms": 5106.48,
+      "annotated_path": "reports/samples/04_xbd_test_hurricane-matthew_00000003_post_disaster_annotated.jpg"
+    },
+    {
+      "id": "42e30cd0-94c0-435f-9c7e-04a5652dde17",
+      "domain": "visdrone_val",
+      "filename": "0000001_02999_d_0000005.jpg",
+      "gps_source": "manual",
+      "building_count": 8,
+      "worst_class": "no_damage",
+      "survivor_count": 5,
+      "priority_score": 3,
+      "priority_level": "MEDIUM",
+      "e2e_latency_ms": 1948.81,
+      "annotated_path": "reports/samples/05_visdrone_val_0000001_02999_d_0000005_annotated.jpg"
+    },
+    {
+      "id": "3c55cfd0-8ae8-489c-be3a-99c37e2c6d54",
+      "domain": "visdrone_val",
+      "filename": "0000001_03499_d_0000006.jpg",
+      "gps_source": "manual",
+      "building_count": 10,
+      "worst_class": "major_damage",
+      "survivor_count": 9,
+      "priority_score": 8,
+      "priority_level": "HIGH",
+      "e2e_latency_ms": 2294.41,
+      "annotated_path": "reports/samples/06_visdrone_val_0000001_03499_d_0000006_annotated.jpg"
+    },
+    {
+      "id": "6c2ddc9a-b6ad-483c-9f0c-2573a18de932",
+      "domain": "visdrone_val",
+      "filename": "0000001_03999_d_0000007.jpg",
+      "gps_source": "manual",
+      "building_count": 3,
+      "worst_class": "major_damage",
+      "survivor_count": 13,
+      "priority_score": 8,
+      "priority_level": "HIGH",
+      "e2e_latency_ms": 1277.5,
+      "annotated_path": "reports/samples/07_visdrone_val_0000001_03999_d_0000007_annotated.jpg"
+    },
+    {
+      "id": "a71be70d-3ca2-4a68-9384-2b4ab063d4db",
+      "domain": "visdrone_val",
+      "filename": "0000001_04527_d_0000008.jpg",
+      "gps_source": "manual",
+      "building_count": 7,
+      "worst_class": "major_damage",
+      "survivor_count": 49,
+      "priority_score": 8,
+      "priority_level": "HIGH",
+      "e2e_latency_ms": 1730.1,
+      "annotated_path": "reports/samples/08_visdrone_val_0000001_04527_d_0000008_annotated.jpg"
+    },
+    {
+      "id": "c8d70164-623b-435e-8745-f5c534986376",
+      "domain": "sard_val",
+      "filename": "gss1007_jpg.rf.efc15b26b138ce05cd67dacceade4d3a.jpg",
+      "gps_source": "none",
+      "building_count": 0,
+      "worst_class": null,
+      "survivor_count": 1,
+      "priority_score": 1,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 801.53,
+      "annotated_path": "reports/samples/09_sard_val_gss1007_jpg.rf.efc15b26b138ce05cd67dacceade4d3a_annotated.jpg"
+    },
+    {
+      "id": "231301eb-5d0a-40fe-8e9e-5ae87d5539de",
+      "domain": "sard_val",
+      "filename": "gss1009_jpg.rf.0f51d42e5c53bd18c4b08bf7fbc7846f.jpg",
+      "gps_source": "none",
+      "building_count": 0,
+      "worst_class": null,
+      "survivor_count": 0,
+      "priority_score": 0,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 812.56,
+      "annotated_path": "reports/samples/10_sard_val_gss1009_jpg.rf.0f51d42e5c53bd18c4b08bf7fbc7846f_annotated.jpg"
+    },
+    {
+      "id": "87adaadf-4c74-4e8a-8363-f888211b60c7",
+      "domain": "sard_val",
+      "filename": "gss1009_jpg.rf.1354971ff455973bfb7975ec14493ee6.jpg",
+      "gps_source": "none",
+      "building_count": 0,
+      "worst_class": null,
+      "survivor_count": 0,
+      "priority_score": 0,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 999.03,
+      "annotated_path": "reports/samples/11_sard_val_gss1009_jpg.rf.1354971ff455973bfb7975ec14493ee6_annotated.jpg"
+    },
+    {
+      "id": "d90e4fe7-d830-4faa-ac5f-89e36db2af95",
+      "domain": "sard_val",
+      "filename": "gss1009_jpg.rf.219801e0bc681b08c69b4e6e6f86195b.jpg",
+      "gps_source": "none",
+      "building_count": 2,
+      "worst_class": "no_damage",
+      "survivor_count": 2,
+      "priority_score": 2,
+      "priority_level": "LOW",
+      "e2e_latency_ms": 1164.21,
+      "annotated_path": "reports/samples/12_sard_val_gss1009_jpg.rf.219801e0bc681b08c69b4e6e6f86195b_annotated.jpg"
+    }
+  ]
+}

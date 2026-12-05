@@ -1,0 +1,33 @@
+seed: 42
+base_model: yolov8s.pt
+stage1:
+  name: visdrone_person
+  data_yaml: data/processed/visdrone_person/data.yaml
+  imgsz: 960
+  epochs: 40
+  batch: 8
+  lr0: 0.01
+  patience: 8
+stage2:
+  name: sard_person
+  data_yaml: data/processed/sard_person/data.yaml
+  imgsz: 960
+  epochs: 30
+  batch: 8
+  lr0: 0.002
+  patience: 8
+threshold_tuning:
+  min_precision: 0.5
+  default_threshold: 0.25
+tiled_inference:
+  tile_size: 640
+  overlap: 0.2
+  iou_threshold: 0.45
+output_dir: models/survivor_detector
+report_dir: reports/survivor_detector
+smoke_test:
+  enabled_on_cpu: true
+  max_samples: 50
+  epochs: 1
+  imgsz: 640
+  batch: 4

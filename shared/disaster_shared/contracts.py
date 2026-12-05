@@ -24,6 +24,17 @@ DamageClass = Literal["no_damage", "minor_damage", "major_damage", "destroyed"]
 GpsSource = Literal["exif", "manual", "none"]
 PriorityLevel = Literal["LOW", "MEDIUM", "HIGH", "CRITICAL"]
 ServiceStatus = Literal["ok", "unavailable"]
+BriefingSource = Literal["groq", "template"]
+BriefingFallbackReason = Literal[
+    "disabled",
+    "no_key",
+    "timeout",
+    "rate_limited",
+    "auth_error",
+    "network_error",
+    "validation_failed",
+    "empty_response",
+]
 
 
 class GpsInfo(BaseModel):
@@ -144,11 +155,28 @@ class ServiceHealthSummary(BaseModel):
     error: str | None = None
 
 
+class BriefingHealthInfo(BaseModel):
+    enabled: bool = False
+    key_present: bool = False
+    last_status: str | None = None
+
+
+class BriefingResponse(BaseModel):
+    id: str
+    text: str
+    source: BriefingSource
+    model: str | None = None
+    fallback_reason: BriefingFallbackReason | None = None
+    validated: bool = True
+    generated_at: str
+
+
 class GatewayHealthResponse(BaseModel):
     status: Literal["ok", "degraded"]
     service: str = "gateway"
     mock_mode: bool = False
     services: dict[str, ServiceHealthSummary]
+    briefing: BriefingHealthInfo = Field(default_factory=BriefingHealthInfo)
 
 
 class ResultSummary(BaseModel):

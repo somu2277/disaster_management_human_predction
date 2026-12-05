@@ -1,0 +1,19 @@
+seed: 42
+model: yolov8s.pt
+data_yaml: data/processed/xbd_buildings/data.yaml
+imgsz: 1024
+epochs: 50
+batch: 8
+patience: 10
+amp: true
+device: auto
+project: runs/building_detector
+name: train
+output_dir: models/building_detector
+report_dir: reports/building_detector
+smoke_test:
+  enabled_on_cpu: true
+  max_samples: 50
+  epochs: 1
+  imgsz: 640
+  batch: 4
